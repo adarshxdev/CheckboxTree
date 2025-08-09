@@ -1,0 +1,73 @@
+/* Root Layout */
+.app-root {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f0f0f0;
+    padding: 20px;
+}
+
+/* Main Container */
+.app-container {
+    width: 100%;
+    max-width: 500px;
+    background: white;
+    border: 1px solid #ccc;
+    padding: 20px;
+}
+
+/* Title */
+.app-title {
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Search Bar */
+.search-bar {
+    margin-bottom: 15px;
+}
+
+.search-bar input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #aaa;
+}
+
+/* Checkbox Tree */
+.checkbox-tree {
+    width: 100%;
+}
+
+.checkbox-item {
+    display: flex;
+    align-items: center;
+    padding: 5px;
+}
+
+.checkbox-label {
+    margin-left: 8px;
+}
+
+/* Selected Pills */
+.selected-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-top: 10px;
+}
+
+.pill {
+    background: #ddd;
+    padding: 5px 10px;
+    border-radius: 12px;
+}
+
+.pill-remove {
+    background: none;
+    border: none;
+    cursor: pointer;
+    margin-left: 5px;
+}
